@@ -1,0 +1,548 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: #222;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 100px;
+}
+
+.links ul {
+    display: flex;
+    gap: 40px;
+}
+
+.links a {
+    font-size: 18px;
+    transition: .3s;
+}
+
+
+.logo img {
+    width: 70px;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.search,
+.cart {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #F3FBF8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.navbar-right button {
+    padding: 12px 28px;
+    background: #09A66D;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+}
+
+
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header-main {
+    width: 100%;
+    height: 850px;
+    background: #F3FBF8;
+    position: relative;
+}
+
+.header-text {
+    text-align: center;
+}
+
+.header-text h1 {
+    font-size: 64px;
+    padding-top: 90px;
+    margin-bottom: 20px;
+}
+
+.header-text p {
+    width: 700px;
+    margin: 0 auto;
+    color: #555;
+    line-height: 32px;
+    font-size: 20px;
+}
+
+.arrow {
+    margin: 40px auto;
+}
+
+/* ===========================
+   HEADER IMAGES
+=========================== */
+
+.leaf {
+    position: absolute;
+    top: -40px;
+    left: 0;
+}
+
+.foods {
+    position: absolute;
+    left: 100px;
+    bottom: 0;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.cards {
+    position: absolute;
+    right: 120px;
+    top: 180px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    padding: 20px 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+
+
+.card h2 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #666;
+}
+
+/* ===========================
+   MAIN ONE
+=========================== */
+
+.main-one {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    padding: 150px 100px;
+}
+
+.main-one-text {
+    width: 650px;
+}
+
+.main-one-text h1 {
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.main-one-text p {
+    font-size: 20px;
+    color: #555;
+    line-height: 32px;
+    margin-bottom: 45px;
+}
+
+/* ===========================
+   SERVICE BOX
+=========================== */
+
+.service-box {
+    width: 500px;
+    min-height: 160px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 35px 40px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.service-box:hover {
+    background: #F3FBF8;
+}
+
+.service-box img {
+    width: 80px;
+    height: 80px;
+}
+
+.service-box h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.service-box p {
+    font-size: 17px;
+    color: #555;
+    line-height: 28px;
+    margin: 0;
+}
+
+/* ===========================
+   RIGHT IMAGE
+=========================== */
+
+.main-one-image {
+    position: relative;
+    width: 550px;
+    height: 700px;
+    margin-top: 100px;
+}
+
+.circle {
+    position: absolute;
+    top: 0;
+    left: 70px;
+}
+
+.left-fruit {
+    position: absolute;
+    left: 120px;
+    top: 70px;
+}
+
+.right-fruit {
+    position: absolute;
+    left: 100px;
+    top: 60px;
+}
+
+.person {
+    position: absolute;
+    left: 60px;
+    top: -120px;
+    z-index: 3;
+}
+
+.gradient {
+    position: absolute;
+    bottom: 20vh;
+    left: 200px;
+}
+
+.dots {
+    position: absolute;
+    top: -180px;
+    left: -250px;
+}
+
+/* ===========================
+   MAIN TWO
+=========================== */
+
+.main-two {
+    width: 100%;
+    min-height: 850px;
+    background: #f3fbf8;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 100px;
+}
+
+.main-two-image img {
+    width: 550px;
+}
+
+.main-two-text {
+    width: 600px;
+}
+
+.main-two-text h1 {
+    font-size: 58px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.main-two-text p {
+    font-size: 20px;
+    line-height: 32px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.main-two-arrow {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.main-two-arrow .arrow {
+    margin: 0;
+}
+
+.main-two-arrow .leaf {
+    position: static;
+    width: 90px;
+}
+
+/* ===========================
+   MAIN THREE
+=========================== */
+
+.main-three {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 150px 100px;
+}
+
+.main-three-text {
+    width: 650px;
+}
+
+.main-three-text h1 {
+    font-size: 55px;
+    margin-bottom: 30px;
+}
+
+.main-three-text p {
+    font-size: 20px;
+    color: #555;
+    line-height: 32px;
+    margin-bottom: 40px;
+}
+
+.customer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.customer h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.slider {
+    width: 140px;
+}
+
+.main-three-image {
+    position: relative;
+}
+
+.small-image {
+    position: absolute;
+    left: -40px;
+    bottom: -70px;
+}
+
+/* ===========================
+   MAIN FOUR
+=========================== */
+
+.main-four {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 120px 100px;
+}
+
+.phone-image {
+    position: relative;
+}
+
+.phone {
+    position: absolute;
+    left: 55px;
+    top: 30px;
+}
+
+.main-four-text {
+    width: 650px;
+}
+
+.main-four-text button {
+    background: #f3fbf8;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 18px;
+    margin-bottom: 25px;
+    cursor: pointer;
+}
+
+.main-four-text h1 {
+    font-size: 55px;
+    margin-bottom: 30px;
+}
+
+.main-four-text p {
+    font-size: 20px;
+    color: #555;
+    line-height: 32px;
+    margin-bottom: 40px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer {
+    width: 100%;
+    background: #fff;
+    padding: 70px 8%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-logo {
+    width: 70px;
+    margin-bottom: 25px;
+}
+
+.footer-box h3 {
+    font-size: 34px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.footer-box p {
+    color: #666;
+    line-height: 32px;
+    font-size: 17px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin: 18px 0;
+}
+
+.footer-box ul li a {
+    color: #666;
+    font-size: 18px;
+    transition: .3s;
+}
+
+
+.social {
+    margin-top: 30px;
+}
+
+.social a {
+    width: 45px;
+    height: 45px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    color: #222;
+    font-size: 22px;
+    margin-right: 15px;
+    transition: .3s;
+}
+
+
+
+
+
+.order-btn{
+    position:absolute;
+    left:35px;
+    top:20px;
+
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+    color:#222;
+    font-size:28px;
+    font-weight:500;
+    margin-left: 90vh;
+    margin-top: 40vh;
+}
+
+.circle{
+    width:68px;
+    height:68px;
+    border-radius:50%;
+    background:#10b36b;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-left:10vh;
+    margin-top: -2vh;
+    color:#fff;
+    font-size:28px;
+
+    transition:.3s;
+}
+
